@@ -1,40 +1,54 @@
-# Tugas Penerapan GUI
+# Kalkulator Manajemen Gaji Bulanan (`ManajemenGajiGUI`)
 
-Repositori ini berisi implementasi aplikasi berbasis antarmuka grafis (**Graphical User Interface / GUI**) untuk memenuhi tugas mata kuliah pemrograman.
-
-## 5 Komponen Utama GUI (Class & Interface)
-
-| No | Komponen (`Class` / `Interface`) | Jenis | Peran Utama dalam Aplikasi |
-| :--- | :--- | :--- | :--- |
-| 1 | `JFrame` | Class | Jendela utama (*main window*) aplikasi yang menampung seluruh elemen GUI, judul *window*, ukuran layar, dan tombol kontrol jendela. |
-| 2 | `JPanel` | Class | Wadah (*container*) untuk mengelompokkan komponen secara terstruktur (misalnya panel input, panel tombol, atau panel hasil) dengan *layout manager* tertentu. |
-| 3 | `JLabel` | Class | Menampilkan teks informasi statis, judul bagian, atau label kolom input bagi pengguna. |
-| 4 | `JTextField` | Class | Kolom input teks satu baris untuk menerima data atau angka yang dimasukkan oleh pengguna. |
-| 5 | `JButton` & `ActionListener` | Class & Interface | `JButton` menyediakan tombol aksi yang dapat diklik, sedangkan `ActionListener` menangani *event* saat tombol ditekan untuk memproses logika aplikasi. |
+Aplikasi desktop berbasis **Java Swing** untuk membantu menghitung dan membagi alokasi gaji bulanan secara otomatis berdasarkan skema pengelolaan keuangan yang dipilih.
 
 ---
 
-### Rincian Peran Tiap Komponen
+## 5 Komponen Utama GUI (`Class` & `Interface`)
 
-1. **`JFrame` (Window Utama)**
-   Digunakan sebagai *frame* utama aplikasi. Mengatur ukuran jendela, posisi tampilan di layar, perilaku saat ditutup, serta menjadi tempat menempelnya *panel* utama.
+| No | Komponen (`Class` / `Interface`) | Jenis | Peran Utama dalam Aplikasi |
+| :--- | :--- | :--- | :--- |
+| 1 | `JFrame` | Class | Jendela utama aplikasi berjudul **"Kalkulator Manajemen Gaji Bulanan"** yang menampung seluruh komponen antarmuka. |
+| 2 | `JPanel` | Class | Wadah pengatur tata letak (*container*) untuk mengelompokkan kontrol input di bagian atas serta area tampilan hasil di bagian bawah. |
+| 3 | `JLabel` | Class | Menampilkan label keterangan statis seperti **"Gaji Bulanan (Rp):"** dan **"Pilih Skema:"**. |
+| 4 | `JTextField` & `JComboBox` | Class | `JTextField` menerima input nominal gaji bulanan pengguna, sedangkan `JComboBox` menyediakan pilihan skema alokasi (seperti *Skema Prioritas Tabungan* dan *Skema Seimbang*). |
+| 5 | `JButton` & `ActionListener` | Class & Interface | `JButton` menyediakan tombol **"Hitung Alokasi"** dan **"Reset"**, sedangkan `ActionListener` menangani *event* klik untuk memproses perhitungan atau mengosongkan input/hasil. |
 
-2. **`JPanel` (Pengatur Tata Letak / Container)**
-   Membantu membagi tampilan antarmuka menjadi beberapa bagian agar rapi dan mudah diatur menggunakan *layout* (seperti `BorderLayout`, `GridLayout`, atau `FlowLayout`).
+---
 
-3. **`JLabel` (Label Informasi)**
-   Menampilkan keterangan pada setiap kolom isian, judul aplikasi, maupun status/pesan keluaran singkat di layar.
+### Rincian Peran Komponen pada Aplikasi
 
-4. **`JTextField` (Input Data Pengguna)**
-   Menangkap masukan pengguna (seperti nama, jumlah/nominal, atau parameter input) sebelum divalidasi dan diproses oleh program.
+1. **`JFrame`**
+   Menjadi *window* utama aplikasi beserta tombol kontrol jendela (*minimize*, *maximize*, *close*) dan judul aplikasi.
+2. **`JPanel`**
+   Memisahkan bar kontrol (input nominal, pilihan skema, dan tombol aksi) dengan area keluaran laporan rincian alokasi dana agar tampilan tetap rapi.
+3. **`JLabel`**
+   Memperjelas fungsi tiap kolom kontrol kepada pengguna sebelum memasukkan nilai atau memilih skema.
+4. **`JTextField` & `JComboBox`**
+   * `JTextField` menangkap angka gaji bulanan (contoh pada tampilan: `1000000`).
+   * `JComboBox` memudahkan pengguna berganti skema alokasi tanpa harus mengetik ulang persentase secara manual.
+5. **`JButton` & `ActionListener`**
+   * Tombol **Hitung Alokasi** memicu kalkulasi pembagian pos (*Kebutuhan Pokok*, *Investasi*, *Dana Darurat*, *Kirim Orang Tua*, dan *Hiburan*) beserta saran keuangan.
+   * Tombol **Reset** mengembalikan kolom input gaji menjadi kosong dan membersihkan area hasil perhitungan.
 
-5. **`JButton` & `ActionListener` (Pemicu Aksi & Event Handling)**
-   Menghubungkan interaksi klik pengguna pada tombol (seperti *Hitung*, *Simpan*, *Reset*, atau *Hapus*) dengan metode pemrosesan data dan pembaruan tampilan GUI.
+---
+
+## Tampilan Antarmuka (`GUI Preview`)
+
+* **Perhitungan Skema Prioritas Tabungan (`35% / 25% / 20% / 15% / 5%`)**  
+  ![Skema Prioritas Tabungan](path/to/screenshot-prioritas-tabungan.png)
+
+* **Perhitungan Skema Seimbang (`40% / 15% / 15% / 20% / 10%`)**  
+  ![Skema Seimbang](path/to/screenshot-skema-seimbang.png)
+
+* **Tampilan Setelah Tombol Reset Ditekan**  
+  ![Setelah Reset](path/to/screenshot-reset.png)
+
 
 ---
 
 ## Cara Menjalankan Program
 
-1. *Clone* repositori ini:
+1. *Clone* repositori:
    ```bash
    git clone [https://github.com/juniardiakbar010727-crypto/Tugas-Penerapan-GUI.git](https://github.com/juniardiakbar010727-crypto/Tugas-Penerapan-GUI.git)
