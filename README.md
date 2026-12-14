@@ -36,14 +36,13 @@ Aplikasi desktop berbasis **Java Swing** untuk membantu menghitung dan membagi a
 ## Tampilan Antarmuka (`GUI Preview`)
 
 * **Perhitungan Skema Prioritas Tabungan (`35% / 25% / 20% / 15% / 5%`)**  
-  ![Skema Prioritas Tabungan](path/to/screenshot-prioritas-tabungan.png)
+  ![Skema Prioritas Tabungan](screenshots/prioritas-tabungan.png)
 
 * **Perhitungan Skema Seimbang (`40% / 15% / 15% / 20% / 10%`)**  
-  ![Skema Seimbang](path/to/screenshot-skema-seimbang.png)
+  ![Skema Seimbang](screenshots/skema-seimbang.png)
 
 * **Tampilan Setelah Tombol Reset Ditekan**  
-  ![Setelah Reset](path/to/screenshot-reset.png)
-
+  ![Setelah Reset](screenshots/setelah-reset.png)
 
 ---
 
